@@ -3,12 +3,12 @@ module code.cloudfoundry.org/diego-db-helpers
 go 1.26.7
 
 require (
-	code.cloudfoundry.org/lager/v3 v3.98.0
+	code.cloudfoundry.org/lager/v3 v3.99.0
 	github.com/go-sql-driver/mysql v1.11.0
 	github.com/jackc/pgx/v5 v5.13.0
 	github.com/nu7hatch/gouuid v0.0.0-20131221200532-179d4d0c4d8d
-	github.com/onsi/ginkgo/v2 v2.37.0
-	github.com/onsi/gomega v1.45.0
+	github.com/onsi/ginkgo/v2 v2.40.0
+	github.com/onsi/gomega v1.47.2
 	github.com/tedsuo/ifrit v0.0.0-20260908181113-dd353a7daa27
 )
 
